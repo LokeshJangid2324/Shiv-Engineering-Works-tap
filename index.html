@@ -128,6 +128,132 @@ footer{background:#0b1526;color:#c9d4e3;padding:28px 0;font-size:13px}.foot{disp
         font-size: 19px;
     }
 }
+
+
+/* LOCATION SECTION */
+
+.location-section {
+  padding: 80px 7%;
+  background: #f4f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.location-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.location-heading span {
+  color: #e49b25;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.location-heading h2 {
+  font-size: 36px;
+  color: #10243e;
+  margin: 12px 0;
+}
+
+.location-heading p {
+  color: #667085;
+}
+
+.location-container {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 25px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.location-info {
+  background: #10243e;
+  color: white;
+  padding: 40px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.location-icon {
+  font-size: 38px;
+}
+
+.location-info h3 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.address {
+  color: #d0d9e5;
+  line-height: 1.8;
+}
+
+.contact-detail {
+  margin-top: 20px;
+}
+
+.direction-btn {
+  display: inline-block;
+  width: fit-content;
+  margin-top: 25px;
+  padding: 14px 25px;
+  background: #e9a52e;
+  color: #10243e;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.direction-btn:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.map-container {
+  min-height: 400px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px #00000015;
+}
+
+@media(max-width: 768px) {
+  .location-container {
+    grid-template-columns: 1fr;
+  }
+
+  .location-heading h2 {
+    font-size: 28px;
+  }
+
+  .location-info {
+    padding: 28px;
+  }
+
+  .map-container {
+    min-height: 320px;
+  }
+}
+
+.location-info,
+.map-container {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.location-visible .location-info,
+.location-visible .map-container {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.location-visible .map-container {
+  transition-delay: 0.2s;
+}
 </style></head>
 <body>
 
@@ -156,6 +282,54 @@ footer{background:#0b1526;color:#c9d4e3;padding:28px 0;font-size:13px}.foot{disp
 <section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">Why choose us</div><h2>Work made around your requirement</h2><p>From everyday utility items to custom gate designs, discuss your requirement directly with Shiv Engineering Works.</p></div><div class="features"><div class="feature"><div class="ico">🛠️</div><h3>Custom fabrication</h3><p>Made-to-order work based on your size, design and use.</p></div><div class="feature"><div class="ico">🏠</div><h3>For every space</h3><p>Solutions for homes, offices, schools and commercial places.</p></div><div class="feature"><div class="ico">📐</div><h3>Design flexibility</h3><p>Discuss materials, finish, dimensions and design options.</p></div><div class="feature"><div class="ico">🤝</div><h3>Direct contact</h3><p>Talk to our team for product details, pricing and orders.</p></div></div></div></section>
 <section class="products-area" id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">Our product range</div><h2>Explore products</h2><p>Product photos, details and prices are managed by the shop owner from the website's Admin Panel.</p></div><div class="toolbar"><input id="search" placeholder="Search products..." aria-label="Search products"><select id="sort"><option value="default">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select></div><div class="filters" id="filters"></div><div class="product-grid" id="productGrid"></div></div></section>
 <section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Our services</h2><p>Share your idea or requirement. We will discuss the suitable work and quote.</p></div><div class="service-grid"><div class="service"><div class="ico">🚪</div><h3>Main gates & entry gates</h3><p>Iron, GI and modern-style gates for homes and commercial properties.</p></div><div class="service"><div class="ico">🪟</div><h3>Grills & windows</h3><p>Window grills, safety grills and made-to-measure metal work.</p></div><div class="service"><div class="ico">🧱</div><h3>Iron chokhats & frames</h3><p>Door frames, chokhats and other structural fabrication items.</p></div><div class="service"><div class="ico">🌳</div><h3>Wooden gates & doors</h3><p>Wooden gate and door options based on your design and requirement.</p></div><div class="service"><div class="ico">💧</div><h3>Bathroom & waterproof gates</h3><p>Gate options suitable for wet areas; discuss material and finish before ordering.</p></div><div class="service"><div class="ico">🏗️</div><h3>Custom fabrication</h3><p>Railings, sheds, frames, repair work and other iron-related jobs.</p></div></div><div class="order-band" style="margin-top:25px"><div><h2>Have a design in mind?</h2><p>Send a photo or explain what you need. Custom orders are welcome.</p></div><a class="btn" href="#contact">Discuss Your Order</a></div></div></section>
+
+<section class="location-section" id="location">
+
+  <div class="location-heading">
+    <span>FIND US</span>
+    <h2>Visit Our Location</h2>
+    <p>We are always ready to serve you.</p>
+  </div>
+
+  <div class="location-container">
+
+    <div class="location-info">
+      <div class="location-icon">📍</div>
+      <h3>Shiv Engineering Works</h3>
+
+      <p class="address">
+       mistri market, Purana tijara road, near gopali chowk, Teacher Colony, Tapukara, Rajasthan 301707<br>
+        Your City, State, India
+      </p>
+
+      <div class="contact-detail">
+        <strong>📞 Contact Us</strong>
+        <p>+91 XXXXXXXXXX</p>
+      </div>
+
+      <a
+        href="https://www.google.com/maps/dir/?api=1&destination=mistri market, Purana tijara road, near gopali chowk, Teacher Colony, Tapukara, Rajasthan 301707"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="direction-btn">
+        Get Directions →
+      </a>
+    </div>
+
+    <div class="map-container">
+      <iframe
+        src="https://maps.app.goo.gl/FnwtkvMXQpXDDqYz6"
+        width="100%"
+        height="100%"
+        style="border:0;"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</section>
+
+
 <section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in touch</div><h2>Contact Shiv Engineering Works</h2><p>Ask about a product, request a price or discuss a custom order.</p></div><div class="contact-grid"><div class="contact-card"><h3>Talk to our team</h3><div class="person"><b>Devender Kumar</b><a href="tel:7733818869">7733818869</a><br><a href="tel:9413908223">9413908223</a></div><div class="person"><b>Mahesh Kumar</b><a href="tel:9887985461">9887985461</a><br><a href="tel:8949768661">8949768661</a></div><p class="hint">Call or WhatsApp to confirm product details, measurements, availability and final pricing.</p></div><div class="form-card"><h3>Send an enquiry</h3><form id="enquiry"><label>Your name</label><input id="cname" required placeholder="Enter your name"><label>Phone number</label><input id="cphone" required inputmode="tel" placeholder="Your contact number"><label>Product / service</label><input id="cproduct" placeholder="What are you looking for?"><label>Requirement details</label><textarea id="cmessage" placeholder="Share size, design, quantity or any details"></textarea><button class="btn" type="submit">Send enquiry on WhatsApp</button></form><p class="hint">This opens WhatsApp with your enquiry message. No information is stored by this website.</p></div></div></div></section>
 </main><footer><div class="wrap foot"><div><b>SHIV ENGINEERING WORKS</b><br>Custom gates, grills, chokhats & fabrication.</div><div>© <span id="year"></span> Shiv Engineering Works. All rights reserved.<br><span class="admin-link" id="adminOpen">Owner / Admin Panel</span></div></div></footer>
 <div class="modal" id="adminModal"><div class="modal-box"><button class="close" id="adminClose">×</button><h2>Owner Admin Panel</h2><div id="loginArea"><p>Enter your admin PIN to manage products shown on the website.</p><input id="pin" type="password" placeholder="Admin PIN"><button class="btn dark" id="loginBtn">Login</button><p class="hint">First-time default PIN: <b>1234</b>. Change it after login.</p></div><div id="manageArea" style="display:none"><div class="notice">Products you add here appear in the Products section. Data and uploaded photos are saved in this browser on this device. Export a backup regularly. For a public live website, connect a shared database/storage service later.</div><h3 id="formTitle">Add a product</h3><form class="admin-form" id="productForm"><input type="hidden" id="editId"><div class="admin-grid"><div><label>Product name *</label><input id="pname" required placeholder="e.g. Modern Main Gate"></div><div><label>Category *</label><select id="pcat" required></select></div><div><label>Price (₹)</label><input id="pprice" type="number" min="0" step="1" placeholder="Leave blank for quote"></div><div><label>Price display</label><select id="ppricetype"><option value="fixed">Show entered price</option><option value="quote">Price on request</option></select></div></div><label>Product description</label><textarea id="pdesc" placeholder="Material, design, use, available sizes..."></textarea><label>Product photo</label><input id="pimage" type="file" accept="image/*">
@@ -215,5 +389,35 @@ window.addEventListener("load", function () {
     }
 
 });
+
+
+// Location Section Animation
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const locationSection = document.querySelector(
+    ".location-section"
+  );
+
+  if (!locationSection) return;
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          locationSection.classList.add("location-visible");
+          observer.unobserve(locationSection);
+        }
+      });
+    },
+    {
+      threshold: 0.15
+    }
+  );
+
+  observer.observe(locationSection);
+
+});
+
 
 </script></body></html>
