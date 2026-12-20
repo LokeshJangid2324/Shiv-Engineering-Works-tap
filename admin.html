@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | Shiv Engineering Works</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body class="admin-body">
+    <div class="admin-top"><a class="brand" href="index.html"><span class="brand-mark">SEW</span><span>SHIV
+                <b>ENGINEERING WORKS</b><small>ADMIN CONSOLE</small></span></a><a href="index.html" class="back-link">←
+            View website</a></div>
+    <main class="admin-wrap">
+        <section id="loginPanel" class="login-card">
+            <div class="eyebrow dark"><span></span> SECURE ACCESS</div>
+            <h1>Admin login</h1>
+            <p>Sign in with the authorised Firebase admin account.</p>
+            <form id="loginForm"><label>Email address<input id="adminEmail" type="email" autocomplete="username"
+                        required placeholder="Admin email"></label><label>Password<input id="adminPassword"
+                        type="password" autocomplete="current-password" required
+                        placeholder="Your password"></label><button class="btn btn-dark full-btn" type="submit">Sign in
+                    securely →</button>
+                <p id="loginMessage" class="form-message" role="status"></p>
+            </form><small class="security-note">Admin credentials are not displayed or stored in this website's source
+                code.</small>
+        </section>
+        <section id="dashboardPanel" class="dashboard" hidden>
+            <div class="dashboard-heading">
+                <div>
+                    <div class="eyebrow dark"><span></span> WORKSPACE</div>
+                    <h1>Product manager</h1>
+                    <p>Manage your public product catalogue.</p>
+                </div><button id="logoutBtn" class="btn btn-outline">Sign out</button>
+            </div>
+            <div class="dashboard-stats">
+                <div><span>PRODUCTS</span><b id="totalProducts">0</b></div>
+                <div><span>IN STOCK</span><b id="inStockProducts">0</b></div>
+                <div><span>CATEGORIES</span><b id="totalCategories">0</b></div>
+            </div>
+            <div class="admin-columns">
+                <form id="productForm" class="admin-form">
+                    <h2 id="formTitle">Add a product</h2><input type="hidden" id="productId"><label>Product name<input
+                            id="productName" required maxlength="90"
+                            placeholder="e.g. Modern Main Gate"></label><label>Category<select id="productCategory"
+                            required>
+                            <option value="Gates">Gates</option>
+                            <option value="Grills">Grills</option>
+                            <option value="Doors">Doors</option>
+                            <option value="Wood Work">Wood Work</option>
+                            <option value="Waterproof Work">Waterproof Work</option>
+                            <option value="Chokhat">Chokhat</option>
+                            <option value="Other">Other</option>
+                        </select></label><label>Description<textarea id="productDescription" rows="4" maxlength="700"
+                            placeholder="Describe material, design and use..."></textarea></label>
+                    <div class="form-two"><label>Available sizes<input id="productSizes"
+                                placeholder="e.g. Custom / 3x7 ft"></label><label>Availability<select
+                                id="productAvailability">
+                                <option value="Available">Available</option>
+                                <option value="Made to Order">Made to Order</option>
+                                <option value="Limited">Limited</option>
+                                <option value="Out of Stock">Out of Stock</option>
+                            </select></label></div>
+                    <div class="form-two"><label>Price (₹)<input id="productPrice" type="number" min="0" step="1"
+                                placeholder="Leave blank for enquiry"></label><label class="check-label"><input
+                                id="showPrice" type="checkbox"> Show price publicly</label></div><label>Product
+                        photo<input id="productImage" type="file"
+                            accept="image/png,image/jpeg,image/webp"></label><small class="field-hint">Use clear product
+                        photos. Maximum recommended size: 5 MB.</small>
+                    <div class="form-actions"><button class="btn btn-dark" type="submit" id="saveProductBtn">Save
+                            product</button><button class="btn btn-outline" type="button" id="resetFormBtn">Clear
+                            form</button></div>
+                    <p id="formMessage" class="form-message" role="status"></p>
+                </form>
+                <div class="admin-list-panel">
+                    <div class="list-heading">
+                        <h2>Your products</h2><input id="adminSearch" type="search" placeholder="Search products...">
+                    </div>
+                    <div id="adminProductList" class="admin-product-list">
+                        <p class="muted">Loading...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="admin.js"></script>
+</body>
+
+</html>

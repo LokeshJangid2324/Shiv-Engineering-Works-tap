@@ -1,0 +1,239 @@
+@media(max-width:900px) {
+    .site-header {
+        padding: 0 5%
+    }
+
+    .site-header nav {
+        gap: 15px
+    }
+
+    .hero {
+        padding: 60px 6%;
+        gap: 4%
+    }
+
+    .hero-visual {
+        height: 390px
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .section {
+        padding: 70px 6%
+    }
+
+    .trust-strip {
+        gap: 15px;
+        font-size: 8px
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr
+    }
+
+    .about-content {
+        padding: 65px 8%
+    }
+}
+
+@media(max-width:650px) {
+    .site-header {
+        height: 72px
+    }
+
+    .menu-toggle {
+        display: block;
+        color: var(--navy)
+    }
+
+    .site-header nav {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        padding: 20px 6%;
+        box-shadow: 0 15px 25px #00000012;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px
+    }
+
+    .site-header nav.nav-open {
+        display: flex
+    }
+
+    .site-header nav .nav-cta {
+        text-align: center
+    }
+
+    .brand {
+        font-size: 11px
+    }
+
+    .brand-mark {
+        width: 37px;
+        height: 37px
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7% 55px
+    }
+
+    .hero h1 {
+        font-size: 53px
+    }
+
+    .hero-visual {
+        height: 330px;
+        margin: 15px 10px 0 0
+    }
+
+    .hero-proof {
+        gap: 18px;
+        margin-top: 42px
+    }
+
+    .hero-proof b {
+        font-size: 16px
+    }
+
+    .hero-proof span {
+        font-size: 9px
+    }
+
+    .image-caption {
+        left: -10px
+    }
+
+    .hero-stamp {
+        right: -10px
+    }
+
+    .trust-strip {
+        height: auto;
+        min-height: 60px;
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 10px 14px
+    }
+
+    .trust-strip span {
+        font-size: 8px
+    }
+
+    .trust-strip i {
+        font-size: 10px
+    }
+
+    .section {
+        padding: 60px 7%
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column
+    }
+
+    .section-heading h2 {
+        font-size: 34px
+    }
+
+    .category-grid,
+    .product-grid {
+        grid-template-columns: 1fr
+    }
+
+    .category-card {
+        min-height: 165px
+    }
+
+    .workshop-band {
+        grid-template-columns: 1fr;
+        padding: 65px 8%
+    }
+
+    .workshop-art {
+        height: 210px
+    }
+
+    .location-card {
+        grid-template-columns: 1fr
+    }
+
+    .map-placeholder {
+        min-height: 220px
+    }
+
+    .site-footer {
+        padding: 38px 7%;
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .site-footer>div {
+        flex-wrap: wrap
+    }
+
+    .inner-hero {
+        padding: 70px 7% 55px
+    }
+
+    .inner-hero h1 {
+        font-size: 49px
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 55px 7%
+    }
+
+    .about-year {
+        font-size: 48px
+    }
+
+    .catalogue-tools {
+        align-items: stretch;
+        flex-direction: column
+    }
+
+    .search-input {
+        width: 100%
+    }
+
+    .contact-layout {
+        padding: 35px 7%
+    }
+
+    .contact-panel {
+        padding: 28px
+    }
+
+    .map-panel {
+        padding: 17px
+    }
+
+    .map-top {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .map-frame {
+        height: 290px
+    }
+
+    .hero-actions {
+        gap: 18px;
+        flex-wrap: wrap
+    }
+}

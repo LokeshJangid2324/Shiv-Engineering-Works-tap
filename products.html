@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Shiv Engineering Works</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">SEW</span><span>SHIV
+                <b>ENGINEERING WORKS</b><small>CRAFT & ENGINEERING</small></span></a><button class="menu-toggle"
+            id="menuToggle">☰</button>
+        <nav id="mainNav"><a href="index.html">Home</a><a href="about.html">About</a><a class="active"
+                href="products.html">Products</a><a href="contact.html">Contact</a><a class="nav-cta"
+                href="contact.html">Get a quote ↗</a></nav>
+    </header>
+    <main class="inner-page">
+        <div class="inner-hero compact">
+            <div class="eyebrow"><span></span> PRODUCT CATALOGUE</div>
+            <h1>Made for your<br><em>space & needs.</em></h1>
+            <p>Browse our work. Every product can be discussed and customised for your requirements.</p>
+        </div>
+        <section class="catalogue section">
+            <div class="catalogue-tools">
+                <div id="categoryFilters" class="filter-list"><button class="filter-btn active" data-category="All">All
+                        products</button><button class="filter-btn" data-category="Gates">Gates</button><button
+                        class="filter-btn" data-category="Grills">Grills</button><button class="filter-btn"
+                        data-category="Doors">Doors</button><button class="filter-btn" data-category="Wood Work">Wood
+                        Work</button><button class="filter-btn" data-category="Other">Other</button></div><input
+                    id="productSearch" class="search-input" type="search" placeholder="Search products...">
+            </div>
+            <div id="productGrid" class="product-grid">
+                <p class="muted">Loading products...</p>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span
+                class="brand-mark">SEW</span><span>SHIV <b>ENGINEERING WORKS</b><small>CRAFT &
+                    ENGINEERING</small></span></a>
+        <p>Custom metal & wood work · Made with experience since 1995</p>
+        <div><a href="about.html">About</a><a href="contact.html">Contact</a><a href="admin.html">Admin</a></div>
+        <small>© <span id="year"></span> Shiv Engineering Works.</small>
+    </footer>
+    <script type="module" src="products.js"></script>
+</body>
+
+</html>

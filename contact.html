@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Location | Shiv Engineering Works</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">SEW</span><span>SHIV
+                <b>ENGINEERING WORKS</b><small>CRAFT & ENGINEERING</small></span></a><button class="menu-toggle"
+            id="menuToggle">☰</button>
+        <nav id="mainNav"><a href="index.html">Home</a><a href="about.html">About</a><a
+                href="products.html">Products</a><a class="active" href="contact.html">Contact</a><a class="nav-cta"
+                href="#location">Find us ↗</a></nav>
+    </header>
+    <main class="inner-page">
+        <div class="inner-hero compact">
+            <div class="eyebrow"><span></span> CONTACT & LOCATION</div>
+            <h1>Let's make something<br><em>that lasts.</em></h1>
+            <p>Tell us what you need. We'll help you discuss the right product and requirements.</p>
+        </div>
+        <section class="contact-layout section">
+            <div class="contact-panel">
+                <div class="eyebrow"><span></span> GET IN TOUCH</div>
+                <h2>Talk to our team.</h2>
+                <p>For product details, custom sizes, availability and pricing, contact us directly.</p>
+                <div class="contact-row"><span>PHONE / WHATSAPP</span><b id="contactPhone">Add phone number in
+                        js/firebase-config.js</b></div>
+                <div class="contact-row"><span>WORKSHOP ADDRESS</span><b id="contactAddress">Add your address in
+                        js/firebase-config.js</b></div><a class="btn btn-gold" id="contactWhatsApp" href="#">Chat on
+                    WhatsApp ↗</a>
+            </div>
+            <div class="map-panel" id="location">
+                <div class="map-top">
+                    <div><span class="eyebrow dark"><span></span> OUR WORKSHOP</span>
+                        <h3>Visit Shiv Engineering Works</h3>
+                        <p id="mapAddress">Set your location details in configuration.</p>
+                    </div><a class="btn btn-dark" id="directionsLink" href="#" target="_blank" rel="noopener">Get
+                        directions ↗</a>
+                </div>
+                <div class="map-frame" id="mapFrame">
+                    <div class="map-empty">Your Google Map will appear here after adding your address.</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span
+                class="brand-mark">SEW</span><span>SHIV <b>ENGINEERING WORKS</b><small>CRAFT &
+                    ENGINEERING</small></span></a>
+        <p>Custom metal & wood work · Made with experience since 1995</p>
+        <div><a href="products.html">Products</a><a href="about.html">About</a><a href="admin.html">Admin</a></div>
+        <small>© <span id="year"></span> Shiv Engineering Works.</small>
+    </footer>
+    <script type="module" src="location.js"></script>
+</body>
+
+</html>
