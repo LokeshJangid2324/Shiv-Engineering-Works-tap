@@ -2,20 +2,50 @@ import { db } from "../firebase.js";
 import { businessDetails } from "../firebase-config.js";
 import { collection, getDocs, query, where, limit } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
+
+
 document.addEventListener("DOMContentLoaded", () => {
-  const loader = document.getElementById("pageLoader");
-  window.addEventListener("load", () => setTimeout(() => loader?.classList.add("loader-hidden"), 5000));
-  window.addEventListener("load", function () {
-  const loader = document.getElementById("loader");
 
-  if (loader) {
-    loader.classList.add("hide");
+    const loader = document.getElementById("loader");
+    const progress = document.querySelector(".loading-progress");
+    const percent = document.querySelector(".loading-percent");
 
-    setTimeout(() => {
-      loader.remove();
-    }, 5000);
-  }
+    if (!loader) return;
+
+    const start = Date.now();
+    const duration = 5000;
+
+    function updateLoader() {
+
+        const elapsed = Date.now() - start;
+        const value = Math.min(
+            100,
+            Math.floor((elapsed / duration) * 100)
+        );
+
+        if (progress) {
+            progress.style.width = value + "%";
+        }
+
+        if (percent) {
+            percent.textContent = value + "%";
+        }
+
+        if (elapsed < duration) {
+            requestAnimationFrame(updateLoader);
+        } else {
+            loader.classList.add("hide-loader");
+
+            setTimeout(() => {
+                loader.style.display = "none";
+            }, 850);
+        }
+    }
+
+    updateLoader();
+
 });
+
   document.getElementById("year") && (document.getElementById("year").textContent = new Date().getFullYear());
   const toggle = document.getElementById("menuToggle");
   toggle?.addEventListener("click", () => document.getElementById("mainNav")?.classList.toggle("nav-open"));
