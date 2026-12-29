@@ -18,7 +18,7 @@ export const businessDetails = {
   name: "Shiv Engineering Works",
   phone: "917733818869", 
   
-  address: "mistri market, Purana tijara road, near gopali chowk, Teacher Colony, Tapukara, Rajasthan 301707",
-  mapQuery: "mistri market, Purana tijara road, near gopali chowk, Teacher Colony, Tapukara, Rajasthan 301707",
+  address: "shiv engineering works,mistri market, Purana tijara road, near gopali chowk, Teacher Colony, Tapukara, Rajasthan 301707",
+  mapQuery: "Shiv engineering works,mistri market, Purana tijara road, near gopali chowk, Teacher Colony, Tapukara, Rajasthan 301707",
   whatsappMessage: "Hello Shiv Engineering Works, I would like to enquire about your products."
 };
